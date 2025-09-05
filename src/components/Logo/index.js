@@ -4,9 +4,10 @@ import React from 'react';
 
 const Logo = ({ inverse }) => (
 	<img
-		alt="hackatrack"
+		alt="Mentora"
 		className="logo"
-		src={`${inverse ? '/images/logo-2.png' : '/images/logo.png'}`}
+		src={`images/mentora.png`}
+		style={{ backgroundColor: 'transparent' }} // Added transparent background
 	/>
 );
 

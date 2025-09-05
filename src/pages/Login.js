@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import './Login.css';
 
-import logo from '../assets/logo-complete.png';
+import logo from '../assets/mentora.png';
 import api from '../services/api';
 
 export default function Login({ history }) {

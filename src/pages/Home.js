@@ -11,10 +11,8 @@ const Home = () => (
 	<div>
 		<Navbar />
 		<Header />
-		<Stressful />
-		<Mentoring />
-		<Why />
-		<HowWorks />
+		{/* <HowWorks/> */}
+		<Stressful/>
 		<Footer />
 	</div>
 );
